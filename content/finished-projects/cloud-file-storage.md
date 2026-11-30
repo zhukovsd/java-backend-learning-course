@@ -8,7 +8,7 @@ bookTOC = false
 
 [ТЗ проекта](../projects/cloud-file-storage.md)
 
-174 реализаций на Java, Python, Kotlin, PHP, Go. 79 ревью.
+178 реализаций на Java, Python, Kotlin, PHP, Go. 80 ревью.
 
 Присылайте ваши реализации в чат сообщества - [@zhukovsd_it_chat](https://t.me/zhukovsd_it_chat).
 
@@ -188,3 +188,7 @@ bookTOC = false
 | [cloud-storage](https://gitlab.com/pet777/cloud-storage) | [pet777](https://gitlab.com/pet777) | Python |  |  |
 | [Cloud-v2](https://github.com/Ciltonn/Cloud-v2) | [Ciltonn](https://github.com/Ciltonn) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/0b5168b7e93fcd15a50455fddcf09571) | Александр [@sahapwnz](https://t.me/sahapwnz) |
 | [Cloud-file-storage](https://github.com/grunder-96/Cloud-file-storage) | [grunder-96](https://github.com/grunder-96) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/585017f0eae41bfca6f5f745b8f1e3c8) | Александр [@sahapwnz](https://t.me/sahapwnz) |
+| [cloudstorage](https://github.com/Kirillzhukov737/cloudstorage) | [Kirillzhukov737](https://github.com/Kirillzhukov737) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/85e05d81ac873de4c1ddf14ce9533e59) | Александр [@sahapwnz](https://t.me/sahapwnz) |
+| [cloudstorage](https://gitlab.com/borisbarbaris/cloudstorage) | [borisbarbaris](https://gitlab.com/borisbarbaris) | Python |  |  |
+| [storage](https://github.com/VeraAtnagullova15/storage) | [VeraAtnagullova15](https://github.com/VeraAtnagullova15) | Java |  |  |
+| [CloudStorage](https://github.com/Olegarh86/CloudStorage) | [Olegarh86](https://github.com/Olegarh86) | Java |  |  |
