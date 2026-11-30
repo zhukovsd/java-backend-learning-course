@@ -8,7 +8,7 @@ bookTOC = false
 
 [ТЗ проекта](../projects/hangman.md)
 
-499 реализаций на Java, Python, Go, Kotlin, C#, PHP, Rust, Awk, Gleam, Lua, OCaml, Prolog, Zig. 336 ревью.
+508 реализаций на Java, Python, Go, Kotlin, C#, PHP, Rust, Awk, Gleam, Lua, OCaml, Prolog, Zig. 347 ревью.
 
 Присылайте ваши реализации в чат сообщества - [@zhukovsd_it_chat](https://t.me/zhukovsd_it_chat).
 
@@ -503,7 +503,7 @@ bookTOC = false
 | [hangman_by_Toanio](https://github.com/Toanio/hangman_by_Toanio) | [Toanio](https://github.com/Toanio) | Java | 📝 [Заметки](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm191-toantran-Toanio.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
 | [hangman](https://github.com/ivasn2/hangman) | [ivasn2](https://github.com/ivasn2) | Java | 📝 [Заметки](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm190-ivan-ivasn2.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
 | [Hangman](https://github.com/JalalAyyubov2008/Hangman) | [JalalAyyubov2008](https://github.com/JalalAyyubov2008) | Java |  |  |
-| [Project-1-hangman-](https://github.com/losmiqq/Project-1-hangman-) | [losmiqq](https://github.com/losmiqq) | Python |  |  |
+| [Project-1-hangman-](https://github.com/losmiqq/Project-1-hangman-) | [losmiqq](https://github.com/losmiqq) | Python | 📝 [Заметки](https://gist.github.com/OlegTihii/a391e408209363a3605f9ae821069c1b) | Ринат [@rinat_cv](https://t.me/rinat_cv) |
 | [Hangman](https://github.com/MakeOren/Hangman) | [MakeOren](https://github.com/MakeOren) | Java | 📝 [Заметки](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm192-ruslanshafigulin-MakeOren.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
 | [HangmanGame](https://github.com/MaestroVLG/HangmanGame) | [MaestroVLG](https://github.com/MaestroVLG) | Java | 📝 [Заметки](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm194-kirill-HangmanGame.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
 | [Hangman_game-zhukovsd-Project1](https://github.com/hi-iamdeveloper/Hangman_game-zhukovsd-Project1) | [hi-iamdeveloper](https://github.com/hi-iamdeveloper) | Java | 📝 [Заметки](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm195-ivan-hi-iamdeveloper.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
@@ -513,3 +513,12 @@ bookTOC = false
 | [hangman](https://github.com/brennnessell/hangman) | [brennnessell](https://github.com/brennnessell) | Java | 📝 [Заметки](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm197-sophiamiroshnikova-brennnessel.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
 | [hangman](https://github.com/jpg-aurafarm/hangman) | [jpg-aurafarm](https://github.com/jpg-aurafarm) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/hangman_by_jpg-aurafarm/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [hangman](https://github.com/ambal333/hangman) | [ambal333](https://github.com/ambal333) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/hangman_by_ambal333/review.md) | Виктор [@csatom](https://t.me/csatom) |
+| [hangman-go](https://github.com/DarkRubin/hangman-go) | [DarkRubin](https://github.com/DarkRubin) | Go | 📝 [Заметки](https://github.com/yosakoo/roadmapReview/blob/main/hangman/darkrubin-hangman.md) | Юра [@yosakohf](https://t.me/yosakohf) |
+| [Hangman](https://github.com/smska203/Hangman) | [smska203](https://github.com/smska203) | Java | 📝 [Заметки](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm198-olovie-mska203.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [Hangman](https://github.com/dav1dbl4/Hangman) | [dav1dbl4](https://github.com/dav1dbl4) | Java | 📝 [Заметки](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm199-david-dav1dbl4.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [hangman](https://github.com/rodionvitenberg-ui/hangman) | [rodionvitenberg-ui](https://github.com/rodionvitenberg-ui) | Python | 📝 [Заметки](https://gist.github.com/OlegTihii/476f59d779e8f77b77ca67df3e144d55) | Дмитрий [@DmMaff](https://t.me/DmMaff) |
+| [Hangman_java](https://github.com/krieshka228/Hangman_java) | [krieshka228](https://github.com/krieshka228) | Java | 📝 [Заметки](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm200-kirieshka-kirieshka228.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [Hangman](https://github.com/LitvinenkoVYu/Hangman) | [LitvinenkoVYu](https://github.com/LitvinenkoVYu) | Java | 📝 [#1](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm201-repetitor-LitvinenkoVYu.md), 📝 [#2](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm205-repetitor-LitvinenkoVYu-v2.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [Hangman](https://github.com/klasavch1k/Hangman) | [klasavch1k](https://github.com/klasavch1k) | Java | 📝 [#1](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm202-andrey-klasavch1k.md), 📝 [#2](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm203-andrey-klasavch1k-v2.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [HangMan](https://github.com/kiparissyou-rgb/HangMan) | [kiparissyou-rgb](https://github.com/kiparissyou-rgb) | Java | 📝 [Заметки](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm204-nikitashevchenko-kiparissyou-rgb.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [gohangman](https://github.com/AntonFeoktistov/gohangman) | [AntonFeoktistov](https://github.com/AntonFeoktistov) | Go |  |  |
