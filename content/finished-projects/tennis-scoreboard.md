@@ -8,7 +8,7 @@ bookTOC = false
 
 [ТЗ проекта](../projects/tennis-scoreboard.md)
 
-218 реализаций на Java, Python, Go, Kotlin, C\#, PHP, Ruby. 94 ревью.
+223 реализаций на Java, Python, Go, Kotlin, C\#, PHP, Ruby. 97 ревью.
 
 Присылайте ваши реализации в чат сообщества - [@zhukovsd_it_chat](https://t.me/zhukovsd_it_chat).
 
@@ -230,5 +230,10 @@ bookTOC = false
 | [Tennis-Match-Scoreboard-](https://github.com/Vadim-Neshytoi/Tennis-Match-Scoreboard-) | [Vadim-Neshytoi](https://github.com/Vadim-Neshytoi) | Python |  |  |
 | [TennisScoreboard](https://github.com/STimur/TennisScoreboard) | [STimur](https://github.com/STimur) | Java | 📝 [Заметки](https://github.com/vasiliy-spb/review_tennis-scoreboard_for_timshas-STimur/blob/code-review/code-review/REVIEW_README.md) | Василий [@Chearkov](https://t.me/Chearkov) |
 | [tennis-scoreboard](https://github.com/PronovichV1/tennis-scoreboard) | [PronovichV1](https://github.com/PronovichV1) | Java |  |  |
-| [tennis-scoreboard](https://github.com/fynkoR/tennis-scoreboard) | [fynkoR](https://github.com/fynkoR) | Java |  |  |
+| [tennis-scoreboard](https://github.com/fynkoR/tennis-scoreboard) | [fynkoR](https://github.com/fynkoR) | Java | 📝 [Заметки](https://github.com/vasiliy-spb/review_tennis-scoreboard_for_fynkoR-fynkoR/blob/code-review/code-review/REVIEW_README.md) | Василий [@Chearkov](https://t.me/Chearkov) |
 | [tennis-scoreboard](https://github.com/maff1337/tennis-scoreboard) | [maff1337](https://github.com/maff1337) | Python |  |  |
+| [tennis-scoreboard](https://github.com/KirillBadin/tennis-scoreboard) | [KirillBadin](https://github.com/KirillBadin) | Java | 📝 [Заметки](https://github.com/vasiliy-spb/review_tennis-scoreboard_for_Kirill_Lyam-KirillBadin/blob/code-review/code-review/REVIEW_README.md) | Василий [@Chearkov](https://t.me/Chearkov) |
+| [tennis-scoreboard](https://github.com/TheEmpressDiadema/tennis-scoreboard) | [TheEmpressDiadema](https://github.com/TheEmpressDiadema) | Python |  |  |
+| [tennis-scoreboard_by_Toanio](https://github.com/Toanio/tennis-scoreboard_by_Toanio) | [Toanio](https://github.com/Toanio) | Java | 📝 [Заметки](https://github.com/vasiliy-spb/review_tennis-scoreboard_for_toanio-Toanio/blob/code-review/code-review/REVIEW_README.md) | Василий [@Chearkov](https://t.me/Chearkov) |
+| [tennis-scoreboard](https://github.com/xoaltie/tennis-scoreboard) | [xoaltie](https://github.com/xoaltie) | Java |  |  |
+| [tennis-scoreboard](https://github.com/nakedborn666/tennis-scoreboard) | [nakedborn666](https://github.com/nakedborn666) | Python |  |  |

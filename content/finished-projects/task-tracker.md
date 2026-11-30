@@ -8,7 +8,7 @@ bookTOC = false
 
 [ТЗ проекта](../projects/task-tracker.md)
 
-42 реализаций на Java, Go, Python, C#. 19 ревью.
+46 реализаций на Java, Python, Go, C#. 21 ревью.
 
 Присылайте ваши реализации в чат сообщества - [@zhukovsd_it_chat](https://t.me/zhukovsd_it_chat).
 
@@ -55,4 +55,8 @@ bookTOC = false
 | [task-tracker](https://github.com/gomode13/task-tracker) | [gomode13](https://github.com/gomode13) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/task-tracker_by_gomode13/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [task-tracker](https://github.com/danila11042004/task-tracker) | [danila11042004](https://github.com/danila11042004) | Java |  |  |
 | [Scheduler](https://github.com/timk01/Scheduler) | [timk01](https://github.com/timk01) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/b77ad7d46e6ae9f3302d22f6fadccc25) | Александр [@sahapwnz](https://t.me/sahapwnz) |
-| [task-tracker](https://github.com/okhanzhin/task-tracker) | [okhanzhin](https://github.com/okhanzhin) | Java | 📝 [Заметки]() | Александр [@anelfer](https://t.me/anelfer) |
+| [task-tracker](https://github.com/okhanzhin/task-tracker) | [okhanzhin](https://github.com/okhanzhin) | Java | 📝 [Заметки](https://github.com/reviewer-project/task-tracker-review/blob/main/rv4-okhanzhin.md) | Александр [@anelfer](https://t.me/anelfer) |
+| [task-manager](https://gitlab.com/pet777/task-manager) | [pet777](https://gitlab.com/pet777) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/task-manager_by_pet777/review.md) | Виктор [@csatom](https://t.me/csatom) |
+| [TaskTracker](https://github.com/makson4986/TaskTracker) | [makson4986](https://github.com/makson4986) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/4422906613a3f300207043bf114bdf8e) | Александр [@sahapwnz](https://t.me/sahapwnz) |
+| [Task-tracker](https://github.com/grunder-96/Task-tracker) | [grunder-96](https://github.com/grunder-96) | Java |  |  |
+| [task-tracker-deploy](https://github.com/XanderGI/task-tracker-deploy) | [XanderGI](https://github.com/XanderGI) | Java |  |  |

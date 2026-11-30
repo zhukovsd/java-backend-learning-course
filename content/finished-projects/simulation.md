@@ -8,7 +8,7 @@ bookTOC = false
 
 [ТЗ проекта](../projects/simulation.md)
 
-311 реализаций на Java, Python, Go, Kotlin, PHP, C#, C\#, JavaScript, OCaml. 230 ревью.
+318 реализаций на Java, Python, Go, Kotlin, PHP, C#, C\#, JavaScript, OCaml. 233 ревью.
 
 Присылайте ваши реализации в чат сообщества - [@zhukovsd_it_chat](https://t.me/zhukovsd_it_chat).
 
@@ -325,3 +325,10 @@ bookTOC = false
 | [simulation](https://github.com/ambal333/simulation) | [ambal333](https://github.com/ambal333) | Python |  |  |
 | [Simulation](https://github.com/MYTAHT86/Simulation) | [MYTAHT86](https://github.com/MYTAHT86) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/Simulation_by_MYTAHT86/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [simulation](https://github.com/xoaltie/simulation) | [xoaltie](https://github.com/xoaltie) | Java | 📝 [#1](https://github.com/raketareview/simulation_review/blob/master/content/rev-sim176-dariam-xoaltie.md), 📝 [#2](https://github.com/raketareview/simulation_review/blob/master/content/rev-sim176-dariam-xoaltie.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [simulation](https://github.com/ivasn2/simulation) | [ivasn2](https://github.com/ivasn2) | Java | 📝 [Заметки](https://github.com/raketareview/simulation_review/blob/master/content/rev-sim177-ivan-ivasn2.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [simulation](https://github.com/klescevg/simulation) | [klescevg](https://github.com/klescevg) | Java | 📝 [Заметки](https://github.com/raketareview/simulation_review/blob/master/content/rev-sim178-rg-klescevg.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [SimulationGG](https://github.com/bltntJ/SimulationGG) | [bltntJ](https://github.com/bltntJ) | Java | 📝 [Заметки](https://github.com/raketareview/simulation_review/blob/master/content/rev-sim179-top-bltntJ.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [simulation-go](https://github.com/DarkRubin/simulation-go) | [DarkRubin](https://github.com/DarkRubin) | Go |  |  |
+| [Simulation](https://github.com/7nullStyle4/Simulation) | [7nullStyle4](https://github.com/7nullStyle4) | Java |  |  |
+| [simulation](https://github.com/klasavch1k/simulation) | [klasavch1k](https://github.com/klasavch1k) | Java |  |  |
+| [simulation](https://github.com/Akvamarinika/simulation) | [Akvamarinika](https://github.com/Akvamarinika) | Java |  |  |
