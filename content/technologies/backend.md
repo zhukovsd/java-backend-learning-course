@@ -9,7 +9,7 @@ title = 'Backend'
 
 ## Общие знания
 
-Владение общими знаниями хорошо тем, что они применимы к любой Backend платформе, будь то Java, .Net, NodeJS или другие.
+Владение общими знаниями хорошо тем, что они применимы к любой Backend платформе, будь то Java, .NET, NodeJS или другие.
 
 ### Клиент-серверное взаимодействие, IP адреса, DNS
 
@@ -61,7 +61,7 @@ title = 'Backend'
 - Сессия генерируется при авторизации, сохраняется в БД (колонки - id, user id), ID сессии устанавливается клиенту через куку
 - При каждом запросе клиент отправляет куку, бэкенд приложение ищет сессию в БД по ID из куки, и определяет, какой пользователь сделал запрос
 
-Spring Boot по-умолчанию берёт всю работу с сессиями на себя, и хранит их в памяти. Поэтому, чтобы понимать как они работают, 5 проект реализует работу с сессиями без фреймворков.
+Spring Security по-умолчанию берёт всю работу с сессиями на себя, и хранит их в памяти. Поэтому, чтобы понимать как они работают, 5 проект реализует работу с сессиями и куками вручную.
 
 ### JWT
 
@@ -91,7 +91,6 @@ REST - набор правил взаимодействия клиента и с
 
 - Статьи по REST на хабре - [#1](https://habr.com/ru/post/483202/), [#2](https://habr.com/ru/post/351890/)
 - [Моя лекция](https://www.youtube.com/watch?v=yWzesBoTOvE) по HTTP, API, REST
-- Книга по дизайну REST API - [https://www.amazon.com/REST-Design-Rulebook-Mark-Masse/dp/1449310508](https://www.amazon.com/REST-Design-Rulebook-Mark-Masse/dp/1449310508)
 - Практика - проекты с #3 по #6
 
 ## Java
@@ -111,7 +110,7 @@ REST - набор правил взаимодействия клиента и с
 - [Бесплатный курс](https://www.youtube.com/playlist?list=PLAma_mKffTOTTFqIkLXgHqVuL6xJhb0mr) по Java EE от Наиля Алишева
 - [Статья](https://javarush.com/groups/posts/2529-chastjh-5-servletih-pishem-prostoe-veb-prilozhenie) с примерами на сайте Javarush
 - [Краткое интро](https://www.baeldung.com/intro-to-servlets) в сервлеты от Baeldung
-- Практика - проекты с 3 по 4
+- Практика - проект - “Обмен валют”
 
 ### Spring
 
@@ -127,7 +126,7 @@ Spring - основной фреймворк Java разработчика с д
 
 - Начать можно с [бесплатного плейлиста](https://www.youtube.com/playlist?list=PLAma_mKffTOR5o0WNHnY0mTjKxnCgSXrZ) Алишева на YouTube
 - [Spring - полный курс](https://swiftbook.org/courses/438) Наиля Алишева - разделы Spring Core, Spring MVC, Spring Boot, Spring Security
-- Практика - проекты с 5 по 7
+- Практика - проекты с 4 по 7
 
 ### Шаблонизаторы веб-страниц
 
@@ -143,11 +142,10 @@ Spring - основной фреймворк Java разработчика с д
 
 - [Видео](https://www.youtube.com/watch?v=w1FjeTZxQrQ&list=PLAma_mKffTOR5o0WNHnY0mTjKxnCgSXrZ&index=23) Алишева про Thymeleaf
 - [Документация](https://www.thymeleaf.org/doc/tutorials/3.0/usingthymeleaf.html)
-- Практика - проекты 5, 6
 
 ## Что дальше
 
-Перечисленные выше знания и инструменты - база для Java Junior. Если есть желание и необходимость углубиться в Backend технологии, советую обратить внимание на:
+Перечисленные выше знания и инструменты - база для Java Backend. Если есть желание и необходимость углубиться в Backend технологии, советую обратить внимание на:
 - Websocket
 - XML, Protobuf
 - Альтернативны REST - SOAP, GRPC, GraphQL
