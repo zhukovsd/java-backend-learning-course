@@ -8,7 +8,7 @@ bookTOC = false
 
 [ТЗ проекта](../projects/task-tracker.md)
 
-46 реализаций на Java, Python, Go, C#. 21 ревью.
+49 реализаций на Java, Python, Go, C#. 25 ревью.
 
 Присылайте ваши реализации в чат сообщества - [@zhukovsd_it_chat](https://t.me/zhukovsd_it_chat).
 
@@ -58,5 +58,8 @@ bookTOC = false
 | [task-tracker](https://github.com/okhanzhin/task-tracker) | [okhanzhin](https://github.com/okhanzhin) | Java | 📝 [Заметки](https://github.com/reviewer-project/task-tracker-review/blob/main/rv4-okhanzhin.md) | Александр [@anelfer](https://t.me/anelfer) |
 | [task-manager](https://gitlab.com/pet777/task-manager) | [pet777](https://gitlab.com/pet777) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/task-manager_by_pet777/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [TaskTracker](https://github.com/makson4986/TaskTracker) | [makson4986](https://github.com/makson4986) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/4422906613a3f300207043bf114bdf8e) | Александр [@sahapwnz](https://t.me/sahapwnz) |
-| [Task-tracker](https://github.com/grunder-96/Task-tracker) | [grunder-96](https://github.com/grunder-96) | Java |  |  |
-| [task-tracker-deploy](https://github.com/XanderGI/task-tracker-deploy) | [XanderGI](https://github.com/XanderGI) | Java |  |  |
+| [Task-tracker](https://github.com/grunder-96/Task-tracker) | [grunder-96](https://github.com/grunder-96) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/95eb950d6abf4db3a2ac9a46cc2b2331) | Александр [@sahapwnz](https://t.me/sahapwnz) |
+| [task-tracker-deploy](https://github.com/XanderGI/task-tracker-deploy) | [XanderGI](https://github.com/XanderGI) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/90ec47a7bd9870be80fd62321bacb577) | Александр [@sahapwnz](https://t.me/sahapwnz) |
+| [TaskTracker](https://github.com/Ciltonn/TaskTracker) | [Ciltonn](https://github.com/Ciltonn) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/c3560383a77c18a3179426156c6ce91e) | Александр [@sahapwnz](https://t.me/sahapwnz) |
+| [todolist-monorepo](https://github.com/Vlad06091992/todolist-monorepo) | [Vlad06091992](https://github.com/Vlad06091992) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/74496aa712df5b6e56922800f9bf32d6) | Александр [@sahapwnz](https://t.me/sahapwnz) |
+| [task-tracker](https://github.com/blazing-band/task-tracker) | [blazing-band](https://github.com/blazing-band) | Python |  |  |
