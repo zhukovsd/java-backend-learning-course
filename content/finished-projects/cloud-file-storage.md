@@ -8,7 +8,7 @@ bookTOC = false
 
 [ТЗ проекта](../projects/cloud-file-storage.md)
 
-178 реализаций на Java, Python, Kotlin, PHP, Go. 80 ревью.
+184 реализаций на Java, Python, Kotlin, PHP, Go. 90 ревью.
 
 Присылайте ваши реализации в чат сообщества - [@zhukovsd_it_chat](https://t.me/zhukovsd_it_chat).
 
@@ -159,7 +159,7 @@ bookTOC = false
 | [cloud-storage](https://github.com/WayneHays/cloud-storage) | [WayneHays](https://github.com/WayneHays) | Java | 📝 [Заметки](https://github.com/reviewer-project/cloud-storage-review/blob/main/rv20-WayneHays.md) | Александр [@anelfer](https://t.me/anelfer) |
 | [cloud-storage](https://github.com/Danil6789/cloud-storage) | [Danil6789](https://github.com/Danil6789) | Java |  |  |
 | [cloud-file-storage](https://github.com/Nurbolat-yes/cloud-file-storage) | [Nurbolat-yes](https://github.com/Nurbolat-yes) | Java |  |  |
-| [Cloud_file_storage](https://github.com/George11pro/Cloud_file_storage) | [George11pro](https://github.com/George11pro) | Python | 📝 [Заметки](https://gist.github.com/Asenim/24aa98874ad9166150b7c12e09a2daf7) | Альф [@Asinim](https://t.me/Asinim) |
+| [Cloud_file_storage](https://github.com/George11pro/Cloud_file_storage) | [George11pro](https://github.com/George11pro) | Python | 📝 [#1](https://gist.github.com/Asenim/24aa98874ad9166150b7c12e09a2daf7), 📝 [#2](https://gist.github.com/Asenim/e57444ff0beace9ef3fe35eff5b09d05) | Альф [@Asinim](https://t.me/Asinim) |
 | [filecloud](https://github.com/ghubnob/filecloud) | [ghubnob](https://github.com/ghubnob) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/b34cd7943a77d97f77cd6e42002119fe) | Александр [@sahapwnz](https://t.me/sahapwnz) |
 | [cloud_file_storage](https://github.com/Aslamkhanov/cloud_file_storage) | [Aslamkhanov](https://github.com/Aslamkhanov) | Java | 📝 [Заметки](https://github.com/reviewer-project/cloud-storage-review/blob/main/rv22-Aslamkhanov.md) | Александр [@anelfer](https://t.me/anelfer) |
 | [python-cloud](https://github.com/Worker2088/python-cloud) | [Worker2088](https://github.com/Worker2088) | Python | 📝 [Заметки](https://gist.github.com/OlegTihii/1c2a65444017eaca1940c64e752b332d) | Максим [@apostol_fet](https://t.me/apostol_fet) |
@@ -189,6 +189,12 @@ bookTOC = false
 | [Cloud-v2](https://github.com/Ciltonn/Cloud-v2) | [Ciltonn](https://github.com/Ciltonn) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/0b5168b7e93fcd15a50455fddcf09571) | Александр [@sahapwnz](https://t.me/sahapwnz) |
 | [Cloud-file-storage](https://github.com/grunder-96/Cloud-file-storage) | [grunder-96](https://github.com/grunder-96) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/585017f0eae41bfca6f5f745b8f1e3c8) | Александр [@sahapwnz](https://t.me/sahapwnz) |
 | [cloudstorage](https://github.com/Kirillzhukov737/cloudstorage) | [Kirillzhukov737](https://github.com/Kirillzhukov737) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/85e05d81ac873de4c1ddf14ce9533e59) | Александр [@sahapwnz](https://t.me/sahapwnz) |
-| [cloudstorage](https://gitlab.com/borisbarbaris/cloudstorage) | [borisbarbaris](https://gitlab.com/borisbarbaris) | Python |  |  |
+| [cloudstorage](https://gitlab.com/borisbarbaris/cloudstorage) | [borisbarbaris](https://gitlab.com/borisbarbaris) | Python | 📝 [Заметки](https://gist.github.com/Asenim/4d1485f63046cca367f5e678240f3f44) | Альф [@Asinim](https://t.me/Asinim) |
 | [storage](https://github.com/VeraAtnagullova15/storage) | [VeraAtnagullova15](https://github.com/VeraAtnagullova15) | Java |  |  |
-| [CloudStorage](https://github.com/Olegarh86/CloudStorage) | [Olegarh86](https://github.com/Olegarh86) | Java |  |  |
+| [CloudStorage](https://github.com/Olegarh86/CloudStorage) | [Olegarh86](https://github.com/Olegarh86) | Java | 📝 [Заметки](https://github.com/reviewer-project/cloud-storage-review/blob/main/rv29-Olegarh86.md) | Александр [@anelfer](https://t.me/anelfer) |
+| [CloudStorage](https://github.com/konvict1204/CloudStorage) | [konvict1204](https://github.com/konvict1204) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/8c9b3e01eca4bc01b0608ed60569bb52) | Александр [@sahapwnz](https://t.me/sahapwnz) |
+| [java_roadmap_file_storage](https://github.com/Vlad06091992/java_roadmap_file_storage) | [Vlad06091992](https://github.com/Vlad06091992) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/5320ec9f1f1d75b9760a35cc4f6ec1e2) | Александр [@sahapwnz](https://t.me/sahapwnz) |
+| [claudStorage](https://github.com/Ikigai-del/cloudStorage) | [Ikigai-del](https://github.com/Ikigai-del) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/33885402dece991fe17b3d1c04f2135e) | Александр [@sahapwnz](https://t.me/sahapwnz) |
+| [Cloud_file_storage](https://github.com/George11pro/Cloud_file_storage) | [George11pro](https://github.com/George11pro) | Python | 📝 [#1](https://gist.github.com/Asenim/24aa98874ad9166150b7c12e09a2daf7), 📝 [#2](https://gist.github.com/Asenim/e57444ff0beace9ef3fe35eff5b09d05) | Альф [@Asinim](https://t.me/Asinim) |
+| [cloud-storage](https://github.com/fynkoR/cloud-storage) | [fynkoR](https://github.com/fynkoR) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/99daad047159415a5fa6b905c9548f90) | Александр [@sahapwnz](https://t.me/sahapwnz) |
+| [cloud-file-storage](https://github.com/klasavch1k/cloud-file-storage) | [klasavch1k](https://github.com/klasavch1k) | Java | 📝 [Заметки](https://gist.github.com/SahaPWNZ/7302c0db38d0bbc335421afde747ec3d) | Александр [@sahapwnz](https://t.me/sahapwnz) |

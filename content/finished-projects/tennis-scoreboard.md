@@ -8,7 +8,7 @@ bookTOC = false
 
 [ТЗ проекта](../projects/tennis-scoreboard.md)
 
-223 реализаций на Java, Python, Go, Kotlin, C\#, PHP, Ruby. 97 ревью.
+228 реализаций на Java, Python, Go, Kotlin, C\#, PHP, Ruby. 101 ревью.
 
 Присылайте ваши реализации в чат сообщества - [@zhukovsd_it_chat](https://t.me/zhukovsd_it_chat).
 
@@ -227,7 +227,7 @@ bookTOC = false
 | [tennis-scoreboard](https://github.com/erkoshqq/tennis-scoreboard) | [erkoshqq](https://github.com/erkoshqq) | Java | 📝 [Заметки](https://github.com/vasiliy-spb/review_tennis-scoreboard_for_techn0phobia-erkoshqq/blob/code-review/code-review/REVIEW_README.md) | Василий [@Chearkov](https://t.me/Chearkov) |
 | [ScoreBoard](https://github.com/konvict1204/ScoreBoard) | [konvict1204](https://github.com/konvict1204) | Java |  |  |
 | [Tableboard](https://github.com/Ikigai-del/Tableboard) | [Ikigai-del](https://github.com/Ikigai-del) | Java | 📝 [Заметки](https://github.com/vasiliy-spb/review_tennis-scoreboard_for_M_K_N_05-Ikigai-del/blob/code-review/code-review/REVIEW_README.md) | Василий [@Chearkov](https://t.me/Chearkov) |
-| [Tennis-Match-Scoreboard-](https://github.com/Vadim-Neshytoi/Tennis-Match-Scoreboard-) | [Vadim-Neshytoi](https://github.com/Vadim-Neshytoi) | Python |  |  |
+| [Tennis-Match-Scoreboard-](https://github.com/Vadim-Neshytoi/Tennis-Match-Scoreboard-) | [Vadim-Neshytoi](https://github.com/Vadim-Neshytoi) | Python | 📝 [Заметки](https://github.com/Victor-Smirnoff/review/blob/main/content/Tennis-Match-Scoreboard_by_Vadim-Neshytoi/review.md) | Виктор [@csatom](https://t.me/csatom) |
 | [TennisScoreboard](https://github.com/STimur/TennisScoreboard) | [STimur](https://github.com/STimur) | Java | 📝 [Заметки](https://github.com/vasiliy-spb/review_tennis-scoreboard_for_timshas-STimur/blob/code-review/code-review/REVIEW_README.md) | Василий [@Chearkov](https://t.me/Chearkov) |
 | [tennis-scoreboard](https://github.com/PronovichV1/tennis-scoreboard) | [PronovichV1](https://github.com/PronovichV1) | Java |  |  |
 | [tennis-scoreboard](https://github.com/fynkoR/tennis-scoreboard) | [fynkoR](https://github.com/fynkoR) | Java | 📝 [Заметки](https://github.com/vasiliy-spb/review_tennis-scoreboard_for_fynkoR-fynkoR/blob/code-review/code-review/REVIEW_README.md) | Василий [@Chearkov](https://t.me/Chearkov) |
@@ -237,3 +237,8 @@ bookTOC = false
 | [tennis-scoreboard_by_Toanio](https://github.com/Toanio/tennis-scoreboard_by_Toanio) | [Toanio](https://github.com/Toanio) | Java | 📝 [Заметки](https://github.com/vasiliy-spb/review_tennis-scoreboard_for_toanio-Toanio/blob/code-review/code-review/REVIEW_README.md) | Василий [@Chearkov](https://t.me/Chearkov) |
 | [tennis-scoreboard](https://github.com/xoaltie/tennis-scoreboard) | [xoaltie](https://github.com/xoaltie) | Java |  |  |
 | [tennis-scoreboard](https://github.com/nakedborn666/tennis-scoreboard) | [nakedborn666](https://github.com/nakedborn666) | Python |  |  |
+| [TennisScore](https://github.com/redsunv/TennisScore) | [redsunv](https://github.com/redsunv) | Java | 📝 [Заметки](https://github.com/vasiliy-spb/review_tennis-scoreboard_for_Redsunv-redsunv/blob/code-review/code-review/REVIEW_README.md) | Василий [@Chearkov](https://t.me/Chearkov) |
+| [tennis-scoreboard](https://github.com/nibirietz/tennis-scoreboard) | [nibirietz](https://github.com/nibirietz) | Python |  |  |
+| [tennis-scoreboard](https://github.com/AlenaBormatova/tennis-scoreboard) | [AlenaBormatova](https://github.com/AlenaBormatova) | Java | 📝 [Заметки](https://github.com/vasiliy-spb/review_tennis-scoreboard_for_alena_bormatova-AlenaBormatova/blob/code-review/code-review/REVIEW_README.md) | Василий [@Chearkov](https://t.me/Chearkov) |
+| [tennis-scoreboard](https://github.com/sutyaginev/tennis-scoreboard) | [sutyaginev](https://github.com/sutyaginev) | Java | 📝 [Заметки](https://github.com/vasiliy-spb/review_tennis-scoreboard_for_EvgeniySutyagin-sutyaginev/blob/code-review/code-review/REVIEW_README.md) | Василий [@Chearkov](https://t.me/Chearkov) |
+| [TennisScoreboard](https://github.com/klasavch1k/TennisScoreboard) | [klasavch1k](https://github.com/klasavch1k) | Java |  |  |

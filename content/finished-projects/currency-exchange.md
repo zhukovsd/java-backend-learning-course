@@ -8,7 +8,7 @@ bookTOC = false
 
 [ТЗ проекта](../projects/currency-exchange.md)
 
-310 реализаций на Java, Python, Go, Kotlin, PHP, C++, C\#, OCaml, Perl. 135 ревью.
+320 реализаций на Java, Python, Go, Kotlin, PHP, C++, C\#, OCaml, Perl. 142 ревью.
 
 Присылайте ваши реализации в чат сообщества - [@zhukovsd_it_chat](https://t.me/zhukovsd_it_chat).
 
@@ -323,4 +323,14 @@ bookTOC = false
 | [currency_exchange](https://github.com/ambal333/currency_exchange) | [ambal333](https://github.com/ambal333) | Python |  |  |
 | [IT_M_JAVA_Exchange_Currency](https://github.com/KoFeVarKaA/IT_M_JAVA_Exchange_Currency) | [KoFeVarKaA](https://github.com/KoFeVarKaA) | Java | 📝 [Заметки](https://gist.github.com/prplhd/ffb8e91edc1408c9a99a398f67406feb) | Дмитрий [@prplhd](https://t.me/prplhd) |
 | [currency-exchange](https://github.com/Tunyaa/currency-exchange) | [Tunyaa](https://github.com/Tunyaa) | Java | 📝 [Заметки](https://gist.github.com/prplhd/f16a1e2b91302bb7700dd8eae72cae19) | Дмитрий [@prplhd](https://t.me/prplhd) |
-| [Currency-Exchange](https://github.com/George11pro/Currency-Exchange) | [George11pro](https://github.com/George11pro) | Python |  |  |
+| [Currency-Exchange](https://github.com/George11pro/Currency-Exchange) | [George11pro](https://github.com/George11pro) | Python | 📝 [Заметки](https://gist.github.com/Asenim/49816a752a39882ee81a7f96fd76567c) | Альф [@Asinim](https://t.me/Asinim) |
+| [CurrencyExchange](https://github.com/aglazovv77-svg/CurrencyExchange) | [aglazovv77-svg](https://github.com/aglazovv77-svg) | Java | 📝 [Заметки](https://gist.github.com/prplhd/583f0f346730dae5a7f95a8cc1a556af) | Дмитрий [@prplhd](https://t.me/prplhd) |
+| [currency-exchange-spring](https://github.com/n1veamen/currency-exchange-spring) | [n1veamen](https://github.com/n1veamen) | Java |  |  |
+| [ExchangeCurrency](https://github.com/spaceee39/ExchangeCurrency) | [spaceee39](https://github.com/spaceee39) | Java | 📝 [Заметки](https://gist.github.com/prplhd/94e0985bdf3984491b145198707ea1b1) | Дмитрий [@prplhd](https://t.me/prplhd) |
+| [CurrencyExchange](https://github.com/klasavch1k/CurrencyExchange) | [klasavch1k](https://github.com/klasavch1k) | Java | 📝 [Заметки](https://gist.github.com/prplhd/bcd27149ec641fdcfe3c8efbc4719803) | Дмитрий [@prplhd](https://t.me/prplhd) |
+| [Currency_exchange](https://github.com/ArtemYaskov03/Currency_exchange) | [ArtemYaskov03](https://github.com/ArtemYaskov03) | Java | 📝 [Заметки](https://gist.github.com/prplhd/17f684cdc0a75137cf88deb29506bfa3) | Дмитрий [@prplhd](https://t.me/prplhd) |
+| [CurrencyExchange](https://github.com/GDPixel/CurrencyExchange) | [GDPixel](https://github.com/GDPixel) | Java | 📝 [Заметки](https://gist.github.com/prplhd/e5947a806fcf038b73d548a48b4e0d33) | Дмитрий [@prplhd](https://t.me/prplhd) |
+| [gocurr](https://github.com/AntonFeoktistov/gocurr) | [AntonFeoktistov](https://github.com/AntonFeoktistov) | Go |  |  |
+| [currency-exchange-golang](https://github.com/DarkRubin/currency-exchange-golang) | [DarkRubin](https://github.com/DarkRubin) | Go |  |  |
+| [Currency_exchange_office](https://github.com/Ivan-cyber-code/Currency_exchange_office) | [Ivan-cyber-code](https://github.com/Ivan-cyber-code) | Java |  |  |
+| [currency-exchange](https://github.com/vne-seti/currency-exchange) | [vne-seti](https://github.com/vne-seti) | Python | 📝 [Заметки](https://github.com/nibirietz/reviews/blob/main/currencies/review-01-ambal333.md) | Роман [@nibirietz](https://t.me/nibirietz) |
