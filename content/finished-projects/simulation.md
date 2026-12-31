@@ -8,7 +8,7 @@ bookTOC = false
 
 [ТЗ проекта](../projects/simulation.md)
 
-318 реализаций на Java, Python, Go, Kotlin, PHP, C#, C\#, JavaScript, OCaml. 233 ревью.
+322 реализаций на Java, Python, Go, Kotlin, PHP, C#, C\#, JavaScript, OCaml. 237 ревью.
 
 Присылайте ваши реализации в чат сообщества - [@zhukovsd_it_chat](https://t.me/zhukovsd_it_chat).
 
@@ -330,5 +330,9 @@ bookTOC = false
 | [SimulationGG](https://github.com/bltntJ/SimulationGG) | [bltntJ](https://github.com/bltntJ) | Java | 📝 [Заметки](https://github.com/raketareview/simulation_review/blob/master/content/rev-sim179-top-bltntJ.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
 | [simulation-go](https://github.com/DarkRubin/simulation-go) | [DarkRubin](https://github.com/DarkRubin) | Go |  |  |
 | [Simulation](https://github.com/7nullStyle4/Simulation) | [7nullStyle4](https://github.com/7nullStyle4) | Java |  |  |
-| [simulation](https://github.com/klasavch1k/simulation) | [klasavch1k](https://github.com/klasavch1k) | Java |  |  |
-| [simulation](https://github.com/Akvamarinika/simulation) | [Akvamarinika](https://github.com/Akvamarinika) | Java |  |  |
+| [simulation](https://github.com/klasavch1k/simulation) | [klasavch1k](https://github.com/klasavch1k) | Java | 📝 [Заметки](https://github.com/raketareview/simulation_review/blob/master/content/rev-sim180-andrey-klasavch1k.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [simulation](https://github.com/Akvamarinika/simulation) | [Akvamarinika](https://github.com/Akvamarinika) | Java | 📝 [Заметки](https://github.com/raketareview/simulation_review/blob/master/content/rev-sim182-dashaakvamarinika-Akvamarinika.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [Simulation_Java](https://github.com/krieshka228/Simulation_Java) | [krieshka228](https://github.com/krieshka228) | Java | 📝 [Заметки](https://github.com/raketareview/simulation_review/blob/master/content/rev-sim183-kirieshka-krieshka228.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [gosim](https://github.com/AntonFeoktistov/gosim) | [AntonFeoktistov](https://github.com/AntonFeoktistov) | Go |  |  |
+| [Simulation](https://github.com/SergeyDjur/Simulation) | [SergeyDjur](https://github.com/SergeyDjur) | Java | 📝 [Заметки](https://github.com/raketareview/simulation_review/blob/master/content/rev-sim184-sergeydjur-SergeyDjur.md) | Алексей [@Raketa4000az](https://t.me/Raketa4000az) |
+| [Simulation](https://github.com/Mikhail-java-dev/Simulation) | [Mikhail-java-dev](https://github.com/Mikhail-java-dev) | Java |  |  |
